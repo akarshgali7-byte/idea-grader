@@ -2,7 +2,8 @@ import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Textarea } from "@/components/ui/textarea";
 import { AnalysisResults } from "@/components/AnalysisResults";
-import { Loader2, Lightbulb, RotateCcw } from "lucide-react";
+import { Logo } from "@/components/Logo";
+import { Loader2, RotateCcw } from "lucide-react";
 import { useToast } from "@/hooks/use-toast";
 import { supabase } from "@/integrations/supabase/client";
 
@@ -48,18 +49,17 @@ const Index = () => {
 
   return (
     <div className="min-h-screen bg-background">
-      <div className="max-w-4xl mx-auto px-4 py-16 sm:py-24">
-        {/* Header */}
-        <div className="text-center mb-12 space-y-3">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 text-primary text-sm font-medium mb-4">
-            <Lightbulb className="w-4 h-4" />
-            AI-Powered Analysis
-          </div>
-          <h1 className="text-4xl sm:text-5xl font-bold tracking-tight text-foreground">
-            Busilyze
+      <header className="max-w-4xl mx-auto px-4 pt-8">
+        <Logo />
+      </header>
+      <div className="max-w-4xl mx-auto px-4 py-12 sm:py-20">
+        <div className="text-center mb-12 space-y-6">
+          <h1 className="font-serif text-5xl sm:text-7xl leading-[1.05] tracking-tight text-foreground">
+            Precision <span className="italic font-light text-muted-foreground">analysis</span><br />
+            for ambitious ideas.
           </h1>
-          <p className="text-muted-foreground max-w-lg mx-auto">
-            Analyze your business idea and get an instant expert rating from A to F across core business dimensions.
+          <p className="text-muted-foreground max-w-xl mx-auto text-lg leading-relaxed">
+            Describe your business idea and receive an instant editorial-grade rating from A to F across the dimensions that decide whether ventures succeed.
           </p>
         </div>
 
