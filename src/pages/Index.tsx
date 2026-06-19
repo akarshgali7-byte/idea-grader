@@ -56,11 +56,10 @@ const Index = () => {
             AI-Powered Analysis
           </div>
           <h1 className="text-4xl sm:text-5xl font-bold tracking-tight text-foreground">
-            Business Idea
-            <span className="text-primary"> Analyzer</span>
+            Busilyze
           </h1>
           <p className="text-muted-foreground max-w-lg mx-auto">
-            Describe your business idea and get an instant AI-powered analysis with grades across key dimensions.
+            Analyze your business idea and get an instant expert rating from A to F across core business dimensions.
           </p>
         </div>
 
