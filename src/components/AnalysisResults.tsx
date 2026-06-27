@@ -99,6 +99,3 @@ export const AnalysisResults = ({ analysis }: { analysis: Analysis }) => {
     </div>
   );
 };
-
-  );
-};

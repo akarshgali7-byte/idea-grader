@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { Helmet } from "react-helmet-async";
 import { Button } from "@/components/ui/button";
 import { Textarea } from "@/components/ui/textarea";
 import { AnalysisResults } from "@/components/AnalysisResults";
@@ -6,6 +7,7 @@ import { Logo } from "@/components/Logo";
 import { Loader2, RotateCcw } from "lucide-react";
 import { useToast } from "@/hooks/use-toast";
 import { supabase } from "@/integrations/supabase/client";
+
 
 const Index = () => {
   const [idea, setIdea] = useState("");
@@ -49,7 +51,16 @@ const Index = () => {
 
   return (
     <div className="min-h-screen bg-background">
+      <Helmet>
+        <title>Busilyze — AI Business Idea Analyzer & Rating Tool</title>
+        <meta name="description" content="Describe your business idea and get an instant A–F rating across market, feasibility, competition, and more. Free AI-powered analysis from Busilyze." />
+        <link rel="canonical" href="/" />
+        <meta property="og:title" content="Busilyze — AI Business Idea Analyzer & Rating Tool" />
+        <meta property="og:description" content="Get an instant A–F rating and expert breakdown for any business idea with Busilyze." />
+        <meta property="og:url" content="/" />
+      </Helmet>
       <header className="max-w-4xl mx-auto px-4 pt-8">
+
         <Logo />
       </header>
       <div className="max-w-4xl mx-auto px-4 py-12 sm:py-20">
