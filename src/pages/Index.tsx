@@ -7,7 +7,6 @@ import { Logo } from "@/components/Logo";
 import { Loader2, RotateCcw, Download } from "lucide-react";
 import { useToast } from "@/hooks/use-toast";
 import { supabase } from "@/integrations/supabase/client";
-import { generateAnalysisPdf } from "@/lib/generatePdf";
 import { PdfPreviewDialog } from "@/components/PdfPreviewDialog";
 
 
