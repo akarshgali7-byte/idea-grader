@@ -37,11 +37,12 @@ export const AnalysisResults = ({ analysis }: { analysis: Analysis }) => {
             <Card key={section.name} className="bg-card border-border/50">
               <CardHeader className="pb-3">
                 <div className="flex items-center justify-between">
-                  <CardTitle asChild className="text-base font-semibold text-card-foreground">
-                    <h3>{section.name}</h3>
+                  <CardTitle className="text-base font-semibold text-card-foreground">
+                    <h3 className="m-0 text-base font-semibold">{section.name}</h3>
                   </CardTitle>
                   <GradeBadge grade={section.grade} />
                 </div>
+
               </CardHeader>
               <CardContent>
                 <p className="text-sm text-muted-foreground leading-relaxed">{section.analysis}</p>
