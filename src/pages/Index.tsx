@@ -185,6 +185,7 @@ const Index = () => {
               </TabsContent>
             </Tabs>
           </div>
+        )}
 
         {analysis && (
           <div className="space-y-6">
