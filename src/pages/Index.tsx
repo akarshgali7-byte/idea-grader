@@ -3,13 +3,11 @@ import { Helmet } from "react-helmet-async";
 import { Button } from "@/components/ui/button";
 import { Textarea } from "@/components/ui/textarea";
 import { AnalysisResults } from "@/components/AnalysisResults";
-import { Logo } from "@/components/Logo";
+import { Layout } from "@/components/Layout";
 import { Loader2, RotateCcw, Download } from "lucide-react";
 import { useToast } from "@/hooks/use-toast";
 import { supabase } from "@/integrations/supabase/client";
 import { PdfPreviewDialog } from "@/components/PdfPreviewDialog";
-import { Tabs, TabsList, TabsTrigger, TabsContent } from "@/components/ui/tabs";
-import { CheckCircle2, XCircle, Lightbulb } from "lucide-react";
 
 
 const Index = () => {
