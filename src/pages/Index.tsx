@@ -8,12 +8,14 @@ import { Loader2, RotateCcw, Download } from "lucide-react";
 import { useToast } from "@/hooks/use-toast";
 import { supabase } from "@/integrations/supabase/client";
 import { generateAnalysisPdf } from "@/lib/generatePdf";
+import { PdfPreviewDialog } from "@/components/PdfPreviewDialog";
 
 
 const Index = () => {
   const [idea, setIdea] = useState("");
   const [analysis, setAnalysis] = useState<any>(null);
   const [loading, setLoading] = useState(false);
+  const [previewOpen, setPreviewOpen] = useState(false);
   const { toast } = useToast();
 
   const handleAnalyze = async () => {
