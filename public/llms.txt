@@ -1,0 +1,9 @@
+# Busilyze
+
+> AI-powered business idea analyzer that grades ideas from A to F across market opportunity, feasibility, competition, and more.
+
+Busilyze takes a plain-language description of a business idea and returns an editorial-grade rating, dimension-by-dimension analysis, key strengths, risks, and recommended next steps.
+
+## Pages
+
+- [Home](/): Submit a business idea and receive an instant AI-generated rating and analysis.

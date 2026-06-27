@@ -21,35 +21,42 @@ export const AnalysisResults = ({ analysis }: { analysis: Analysis }) => {
   return (
     <div className="space-y-8 animate-in fade-in slide-in-from-bottom-4 duration-700">
       {/* Overall Grade */}
-      <div className="text-center space-y-4">
-        <p className="text-sm font-medium tracking-widest uppercase text-muted-foreground">Overall Rating</p>
+      <section className="text-center space-y-4">
+        <h2 className="text-sm font-medium tracking-widest uppercase text-muted-foreground">Overall Rating</h2>
         <GradeBadge grade={analysis.overall_grade} size="lg" />
         <p className="text-foreground/80 max-w-2xl mx-auto leading-relaxed">
           {analysis.overall_summary}
         </p>
-      </div>
+      </section>
 
       {/* Section Grades */}
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-        {analysis.sections.map((section) => (
-          <Card key={section.name} className="bg-card border-border/50">
-            <CardHeader className="pb-3">
-              <div className="flex items-center justify-between">
-                <CardTitle className="text-base font-semibold text-card-foreground">
-                  {section.name}
-                </CardTitle>
-                <GradeBadge grade={section.grade} />
-              </div>
-            </CardHeader>
-            <CardContent>
-              <p className="text-sm text-muted-foreground leading-relaxed">{section.analysis}</p>
-            </CardContent>
-          </Card>
-        ))}
-      </div>
+      <section className="space-y-4">
+        <h2 className="text-sm font-medium tracking-widest uppercase text-muted-foreground">Dimension Breakdown</h2>
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+          {analysis.sections.map((section) => (
+            <Card key={section.name} className="bg-card border-border/50">
+              <CardHeader className="pb-3">
+                <div className="flex items-center justify-between">
+                  <CardTitle className="text-base font-semibold text-card-foreground">
+                    <h3 className="m-0 text-base font-semibold">{section.name}</h3>
+                  </CardTitle>
+                  <GradeBadge grade={section.grade} />
+                </div>
+
+              </CardHeader>
+              <CardContent>
+                <p className="text-sm text-muted-foreground leading-relaxed">{section.analysis}</p>
+              </CardContent>
+            </Card>
+          ))}
+        </div>
+      </section>
 
       {/* Strengths, Risks, Next Steps */}
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+      <section className="space-y-4">
+        <h2 className="text-sm font-medium tracking-widest uppercase text-muted-foreground">Insights &amp; Actions</h2>
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+
         <Card className="bg-card border-border/50">
           <CardHeader className="pb-3">
             <CardTitle className="text-base font-semibold flex items-center gap-2 text-card-foreground">
@@ -88,7 +95,8 @@ export const AnalysisResults = ({ analysis }: { analysis: Analysis }) => {
             ))}
           </CardContent>
         </Card>
-      </div>
+        </div>
+      </section>
     </div>
   );
 };
