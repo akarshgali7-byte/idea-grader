@@ -8,6 +8,8 @@ import { Loader2, RotateCcw, Download } from "lucide-react";
 import { useToast } from "@/hooks/use-toast";
 import { supabase } from "@/integrations/supabase/client";
 import { PdfPreviewDialog } from "@/components/PdfPreviewDialog";
+import { Tabs, TabsList, TabsTrigger, TabsContent } from "@/components/ui/tabs";
+import { CheckCircle2, XCircle, Lightbulb } from "lucide-react";
 
 
 const Index = () => {
