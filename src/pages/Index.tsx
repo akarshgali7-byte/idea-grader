@@ -7,13 +7,14 @@ import { Logo } from "@/components/Logo";
 import { Loader2, RotateCcw, Download } from "lucide-react";
 import { useToast } from "@/hooks/use-toast";
 import { supabase } from "@/integrations/supabase/client";
-import { generateAnalysisPdf } from "@/lib/generatePdf";
+import { PdfPreviewDialog } from "@/components/PdfPreviewDialog";
 
 
 const Index = () => {
   const [idea, setIdea] = useState("");
   const [analysis, setAnalysis] = useState<any>(null);
   const [loading, setLoading] = useState(false);
+  const [previewOpen, setPreviewOpen] = useState(false);
   const { toast } = useToast();
 
   const handleAnalyze = async () => {
@@ -108,16 +109,17 @@ const Index = () => {
           <div className="space-y-6">
             <AnalysisResults analysis={analysis} />
             <div className="flex flex-wrap justify-center gap-3 pt-4">
-              <Button onClick={() => generateAnalysisPdf(analysis, idea)} className="gap-2">
+              <Button onClick={() => setPreviewOpen(true)} className="gap-2">
                 <Download className="w-4 h-4" />
-                Download PDF Report
+                Preview &amp; Download PDF
               </Button>
               <Button variant="outline" onClick={handleReset} className="gap-2">
                 <RotateCcw className="w-4 h-4" />
                 Analyze Another Idea
               </Button>
-            </div>
-          </div>
+      </div>
+      <PdfPreviewDialog open={previewOpen} onOpenChange={setPreviewOpen} analysis={analysis} idea={idea} />
+    </div>
         )}
       </div>
     </div>
