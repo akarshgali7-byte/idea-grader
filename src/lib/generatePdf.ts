@@ -133,5 +133,11 @@ export function generateAnalysisPdf(analysis: Analysis, idea: string) {
     doc.text(`Busilyze  ·  Page ${i} of ${pageCount}`, pageW / 2, pageH - 20, { align: "center" });
   }
 
-  doc.save(`busilyze-analysis-${Date.now()}.pdf`);
+
+  return {
+    filename: `busilyze-analysis-${Date.now()}.pdf`,
+    blob: doc.output("blob") as Blob,
+    save: () => doc.save(`busilyze-analysis-${Date.now()}.pdf`),
+  };
 }
+
