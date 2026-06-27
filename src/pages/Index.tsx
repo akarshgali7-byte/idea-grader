@@ -4,9 +4,10 @@ import { Button } from "@/components/ui/button";
 import { Textarea } from "@/components/ui/textarea";
 import { AnalysisResults } from "@/components/AnalysisResults";
 import { Logo } from "@/components/Logo";
-import { Loader2, RotateCcw } from "lucide-react";
+import { Loader2, RotateCcw, Download } from "lucide-react";
 import { useToast } from "@/hooks/use-toast";
 import { supabase } from "@/integrations/supabase/client";
+import { generateAnalysisPdf } from "@/lib/generatePdf";
 
 
 const Index = () => {
@@ -106,7 +107,11 @@ const Index = () => {
         {analysis && (
           <div className="space-y-6">
             <AnalysisResults analysis={analysis} />
-            <div className="flex justify-center pt-4">
+            <div className="flex flex-wrap justify-center gap-3 pt-4">
+              <Button onClick={() => generateAnalysisPdf(analysis, idea)} className="gap-2">
+                <Download className="w-4 h-4" />
+                Download PDF Report
+              </Button>
               <Button variant="outline" onClick={handleReset} className="gap-2">
                 <RotateCcw className="w-4 h-4" />
                 Analyze Another Idea
