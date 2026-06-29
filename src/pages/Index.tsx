@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useRef } from "react";
 import { Helmet } from "react-helmet-async";
 import { Button } from "@/components/ui/button";
 import { Textarea } from "@/components/ui/textarea";
@@ -8,46 +8,180 @@ import { Loader2, RotateCcw, Download } from "lucide-react";
 import { useToast } from "@/hooks/use-toast";
 import { supabase } from "@/integrations/supabase/client";
 import { PdfPreviewDialog } from "@/components/PdfPreviewDialog";
+import { validateIdea } from "@/lib/validationUtils";
+import { validateGradeResponse } from "@/lib/gradeUtils";
+
+/** Maximum number of automatic retries for 503/504 errors */
+const MAX_RETRIES = 2;
+
+/** Base delay in milliseconds for exponential backoff (doubles each retry) */
+const BASE_RETRY_DELAY_MS = 2000;
+
+/** Client-side request timeout in milliseconds */
+const REQUEST_TIMEOUT_MS = 60000;
+
+/**
+ * Sleeps for the given number of milliseconds.
+ */
+function sleep(ms: number): Promise<void> {
+  return new Promise((resolve) => setTimeout(resolve, ms));
+}
+
+/**
+ * Determines if an error/response status indicates a retryable condition (503 or 504).
+ */
+function isRetryableError(error: any): boolean {
+  if (!error) return false;
+  // Check for HTTP status code in various error shapes
+  const status = error.status || error.statusCode || error.code;
+  if (status === 503 || status === 504) return true;
+  // Check for error message patterns indicating 503/504
+  const msg = (error.message || "").toLowerCase();
+  if (msg.includes("503") || msg.includes("504") || msg.includes("unavailable") || msg.includes("gateway timeout")) {
+    return true;
+  }
+  return false;
+}
 
 const Index = () => {
   const [idea, setIdea] = useState("");
   const [analysis, setAnalysis] = useState<any>(null);
   const [loading, setLoading] = useState(false);
   const [previewOpen, setPreviewOpen] = useState(false);
+  const abortControllerRef = useRef<AbortController | null>(null);
   const { toast } = useToast();
 
   const handleAnalyze = async () => {
-    if (idea.trim().length < 10) {
-      toast({ title: "Too short", description: "Please describe your idea in more detail.", variant: "destructive" });
+    // Run full client-side validation pipeline before calling the Edge Function
+    const validation = validateIdea(idea);
+    if (!validation.valid) {
+      toast({
+        title: "Validation Error",
+        description: validation.error || "Please check your input.",
+        variant: "destructive",
+      });
       return;
     }
 
     setLoading(true);
     setAnalysis(null);
 
-    try {
-      const { data, error } = await supabase.functions.invoke("analyze-idea", {
-        body: { idea: idea.trim() },
-      });
+    let lastError: any = null;
 
-      if (error) throw error;
-      if (data?.error) throw new Error(data.error);
+    for (let attempt = 0; attempt <= MAX_RETRIES; attempt++) {
+      // Wait with exponential backoff before retrying (skip on first attempt)
+      if (attempt > 0) {
+        const delay = BASE_RETRY_DELAY_MS * Math.pow(2, attempt - 1);
+        await sleep(delay);
+      }
 
-      setAnalysis(data);
-    } catch (e: any) {
-      toast({
-        title: "Analysis failed",
-        description: e.message || "Something went wrong. Please try again.",
-        variant: "destructive",
-      });
-    } finally {
-      setLoading(false);
+      // Create a new AbortController for this attempt
+      const controller = new AbortController();
+      abortControllerRef.current = controller;
+
+      // Set up timeout to abort the request after 60 seconds
+      const timeoutId = setTimeout(() => {
+        controller.abort();
+      }, REQUEST_TIMEOUT_MS);
+
+      try {
+        const { data, error } = await supabase.functions.invoke("analyze-idea", {
+          body: { idea: validation.sanitized },
+          headers: {
+            // Signal is not directly supported by supabase-js invoke,
+            // but we handle the abort via the timeout mechanism
+          },
+        });
+
+        clearTimeout(timeoutId);
+
+        // Check if aborted
+        if (controller.signal.aborted) {
+          throw new DOMException("The operation was aborted.", "AbortError");
+        }
+
+        if (error) {
+          // Check if this is a retryable error
+          if (isRetryableError(error) && attempt < MAX_RETRIES) {
+            lastError = error;
+            continue;
+          }
+          throw error;
+        }
+
+        if (data?.error) {
+          const dataError = { message: data.error, status: data.status || data.statusCode };
+          if (isRetryableError(dataError) && attempt < MAX_RETRIES) {
+            lastError = dataError;
+            continue;
+          }
+          throw new Error(data.error);
+        }
+
+        // Validate the response conforms to Grade_Response schema
+        if (!validateGradeResponse(data)) {
+          // If the response is malformed and we can retry, do so
+          if (attempt < MAX_RETRIES) {
+            lastError = new Error("Malformed response from analysis service.");
+            continue;
+          }
+          toast({
+            title: "Invalid Response",
+            description: "We received an unexpected response format. Please try again.",
+            variant: "destructive",
+          });
+          setLoading(false);
+          return;
+        }
+
+        // Success: set analysis and exit retry loop
+        setAnalysis(data);
+        setLoading(false);
+        return;
+      } catch (e: any) {
+        clearTimeout(timeoutId);
+
+        // Handle abort/timeout specifically
+        if (e.name === "AbortError" || controller.signal.aborted) {
+          toast({
+            title: "Request Timeout",
+            description: "Analysis is taking longer than expected. Please try again.",
+            variant: "destructive",
+          });
+          setLoading(false);
+          return;
+        }
+
+        // Check if retryable
+        if (isRetryableError(e) && attempt < MAX_RETRIES) {
+          lastError = e;
+          continue;
+        }
+
+        // Non-retryable error or exhausted retries
+        lastError = e;
+        break;
+      }
     }
+
+    // All retries exhausted or non-retryable error encountered
+    toast({
+      title: "Analysis failed",
+      description: lastError?.message || "Something went wrong. Please try again.",
+      variant: "destructive",
+    });
+    setLoading(false);
   };
 
   const handleReset = () => {
+    // Abort any in-flight request
+    if (abortControllerRef.current) {
+      abortControllerRef.current.abort();
+      abortControllerRef.current = null;
+    }
     setIdea("");
     setAnalysis(null);
+    setLoading(false);
   };
 
   return (

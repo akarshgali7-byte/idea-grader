@@ -12,10 +12,10 @@ const NotFound = () => {
   return (
     <>
       <Helmet>
-        <title>Page Not Found — Busilyze</title>
-        <meta name="description" content="The page you're looking for doesn't exist. Return to Busilyze to analyze your business idea." />
-        <meta property="og:title" content="Page Not Found — Busilyze" />
-        <meta property="og:description" content="The page you're looking for doesn't exist on Busilyze." />
+        <title>Page Not Found — Busilyze Idea Grader</title>
+        <meta name="description" content="The page you're looking for doesn't exist. Return to Busilyze Idea Grader to analyze and rate your business idea." />
+        <meta property="og:title" content="Page Not Found — Busilyze Idea Grader" />
+        <meta property="og:description" content="The page you're looking for doesn't exist. Return to Busilyze Idea Grader to analyze and rate your business idea." />
         <meta property="og:url" content={location.pathname} />
         <link rel="canonical" href={location.pathname} />
         <meta name="robots" content="noindex" />

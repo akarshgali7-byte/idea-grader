@@ -1,0 +1,611 @@
+{
+  "pbtResults": {
+    "2.2 Write property tests for input validation (Property 2 & 3)": {
+      "status": "passed",
+      "lastRunTimestamp": 1782739800940
+    },
+    "2.4 Write property test for rate limiting (Property 4)": {
+      "status": "passed",
+      "lastRunTimestamp": 1782739903378
+    },
+    "2.6 Write property test for Grade Response schema validity (Property 1)": {
+      "status": "passed",
+      "lastRunTimestamp": 1782739904310
+    }
+  },
+  "executionHistory": {
+    "1.1 Remove lovable-tagger dependency and clean Vite config": [
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782738905148
+      },
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782738913282
+      },
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782739171510
+      }
+    ],
+    "1.2 Migrate Supabase Edge Function and type generation": [
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782738905153
+      },
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782739180853
+      },
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782739359915
+      }
+    ],
+    "1.3 Configure CDN deployment and HTTPS/CSP headers": [
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782738905158
+      },
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782739181661
+      },
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782739359137
+      }
+    ],
+    "1.4 Post-migration verification checklist implementation": [
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782738905163
+      },
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782739366251
+      },
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782739577973
+      }
+    ],
+    "2.1 Implement input validation and sanitization module": [
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782738905167
+      },
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782739366923
+      },
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782739578701
+      }
+    ],
+    "2.3 Implement rate limiting in Edge Function": [
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782738905171
+      },
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782739584981
+      },
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782739963549
+      }
+    ],
+    "2.5 Implement Grade_Response schema validation and error handling": [
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782738905175
+      },
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782739585736
+      },
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782739964346
+      }
+    ],
+    "2.7 Implement session-only data persistence policy": [
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782738905180
+      },
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782739586514
+      },
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782739965130
+      }
+    ],
+    "3.1 Enhance PDF Generator with full content and branding": [
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782738905183
+      },
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782740012358
+      },
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782740103677
+      }
+    ],
+    "4. Checkpoint — Ensure all tests pass": [
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782738905189
+      }
+    ],
+    "5.1 Implement per-page meta tags and Open Graph data": [
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782738905193
+      },
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782738914051
+      },
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782739172258
+      }
+    ],
+    "5.2 Update sitemap.xml and robots.txt": [
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782738905197
+      },
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782738914869
+      },
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782739173055
+      }
+    ],
+    "5.3 Implement keyboard navigation and accessibility compliance": [
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782738905201
+      }
+    ],
+    "6.1 Create architecture diagram documentation": [
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782738905205
+      },
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782739182398
+      },
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782739358392
+      }
+    ],
+    "6.2 Document system design and data flow": [
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782738905209
+      },
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782739367658
+      },
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782739579573
+      }
+    ],
+    "6.3 Document Agent Hook contracts and future integration points": [
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782738905214
+      },
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782739368452
+      }
+    ],
+    "6.4 Create epics/user stories breakdown and monetization roadmap": [
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782738905218
+      },
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782739587319
+      },
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782739966303
+      }
+    ],
+    "7. Checkpoint — Phase 1 complete": [
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782738905222
+      }
+    ],
+    "8.1 Set up Supabase Auth and user profile schema": [
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782738905226
+      }
+    ],
+    "8.2 Implement Idea History persistence and display": [
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782738905230
+      }
+    ],
+    "8.4 Implement side-by-side comparison view": [
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782738905234
+      }
+    ],
+    "9.1 Create refine-idea Edge Function": [
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782738905241
+      }
+    ],
+    "9.3 Implement RefinementPanel UI component": [
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782738905245
+      }
+    ],
+    "9.4 Implement refinement version history": [
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782738905249
+      }
+    ],
+    "10. Checkpoint — Phase 2 complete": [
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782738905253
+      }
+    ],
+    "11.1 Create market-analysis Edge Function": [
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782738905257
+      }
+    ],
+    "11.3 Implement Market Analysis UI components": [
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782738905265
+      }
+    ],
+    "12.1 Create generate-canvas Edge Function": [
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782738905273
+      }
+    ],
+    "12.3 Implement CanvasView UI component": [
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782738905281
+      }
+    ],
+    "13. Checkpoint — Phase 3 complete": [
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782738905294
+      }
+    ],
+    "14.1 Create workspace database schema and RLS policies": [
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782738905300
+      }
+    ],
+    "14.2 Implement workspace creation and member management": [
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782738905304
+      }
+    ],
+    "14.3 Implement shared idea history, comments, and voting": [
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782738905308
+      }
+    ],
+    "14.4 Implement workspace archival logic": [
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782738905312
+      }
+    ],
+    "15.1 Implement shareable report generation and public URL": [
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782738905316
+      }
+    ],
+    "15.2 Implement embeddable badge and social sharing": [
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782738905322
+      }
+    ],
+    "15.3 Implement share revocation": [
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782738905326
+      }
+    ],
+    "16. Checkpoint — Phase 4 complete": [
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782738905330
+      }
+    ],
+    "17.1 Create api-v1-analyze Edge Function and key management": [
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782738905333
+      }
+    ],
+    "17.2 Implement API rate limiting per tier": [
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782738905338
+      }
+    ],
+    "17.5 Implement Chrome extension and Slack bot integration": [
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782738905342
+      }
+    ],
+    "17.6 Publish interactive API documentation": [
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782738905347
+      }
+    ],
+    "18.1 Implement streak tracking and badge system": [
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782738905351
+      }
+    ],
+    "18.3 Implement leaderboard and referral system": [
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782738905355
+      }
+    ],
+    "18.4 Implement streak expiry notifications": [
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782738905359
+      }
+    ],
+    "19. Checkpoint — Phase 5 complete": [
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782738905363
+      }
+    ],
+    "20.1 Implement tier definitions and feature gating": [
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782738905368
+      }
+    ],
+    "20.3 Integrate Stripe checkout and subscription management": [
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782738905372
+      }
+    ],
+    "20.4 Implement payment failure handling and promotional codes": [
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782738905376
+      }
+    ],
+    "20.5 Implement admin dashboard for subscription metrics": [
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782738905380
+      }
+    ],
+    "21.1 Create vertical_models table and admin interface": [
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782738905384
+      }
+    ],
+    "21.2 Implement VerticalSelector UI and analysis integration": [
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782738905388
+      }
+    ],
+    "22.1 Create generate-pitch-deck Edge Function": [
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782738905394
+      }
+    ],
+    "22.2 Implement PitchDeckPreview UI and export": [
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782738905398
+      }
+    ],
+    "22.3 Implement financial projections module": [
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782738905402
+      }
+    ],
+    "22.5 Implement one-pager export": [
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782738905406
+      }
+    ],
+    "23. Final Checkpoint — All phases complete": [
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782738905410
+      }
+    ],
+    "1. Lovable.ai Migration & Infrastructure Setup": [
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782739577977
+      }
+    ],
+    "2. Core Analysis Engine Hardening": [
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782739965135
+      }
+    ],
+    "6. Architecture Documentation & Planning Artifacts": [
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782739966307
+      }
+    ],
+    "2.2 Write property tests for input validation (Property 2 & 3)": [
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782740006810
+      }
+    ],
+    "2.4 Write property test for rate limiting (Property 4)": [
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782740007685
+      }
+    ],
+    "2.6 Write property test for Grade Response schema validity (Property 1)": [
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782740008552
+      }
+    ],
+    "3. PDF Export Enhancement": [
+      {
+        "executionId": "2d77eba2-7209-46c3-8717-55c5b01e96c7",
+        "chatSessionId": "d8fd0ef6-ef1b-436f-890d-89a4e855557f",
+        "timestamp": 1782740103682
+      }
+    ]
+  }
+}
